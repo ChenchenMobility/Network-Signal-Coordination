@@ -1,20 +1,17 @@
-# Network-Signal-Coordination
+# Traffic Signal Coordination Network Partitioning Resources
 
-This repository provides the implementation of a network partitioning framework for identifying traffic signal coordination groups in urban road networks.
+This repository provides data, SUMO experiment resources, and selected simulation outputs supporting the paper **"Identifying Intersection Groups for Traffic Signal Coordination in Urban Road Networks: A Network Partitioning Approach."**
 
-## Description of Code
+## Repository contents
 
-The full data and code will be open-sourced upon publication. The repository will include:
+- `houston_network/` provides the Houston demand table, observed hourly demand factors, source demand image, SUMO network, and an example midday signal-timing plan in XML and CSV formats.
+- `scripts/` provides the network-building workflows for Houston and Ingolstadt, SUMO experiment runners, the SCN network-partitioning implementation, and the random-demand simulation workflow.
+- `simulation_results/` provides the reported average-delay and average-travel-time tables together with selected SUMO outputs for both networks, all time-of-day periods, and all evaluated control methods. Separate signal-timing XML files are included when a case uses an additional timing program; plans embedded in a SUMO network are not duplicated as additional files.
 
-- Houston urban road network traffic simulation settings
-- Network partitioning algorithm
-- Traffic signal timing plan generation
-- Simulation outputs and processed experimental results
+## Network provenance
 
-## Source Simulation Data
+The Germany test case is based on the Ingolstadt21 network distributed by the external [LucasAlegre/sumo-rl repository](https://github.com/LucasAlegre/sumo-rl/tree/main/sumo_rl/nets/RESCO/ingolstadt21). Please check that upstream project for its original network provenance and licensing terms. The Houston materials package the network and demand resources prepared for the study.
 
-We acknowledge the SUMO-RL research group for providing the original Ingolstadt simulation environment. The source simulation framework is based on the SUMO-RL repository:
+## Scope
 
-https://github.com/LucasAlegre/sumo-rl
-
-The Houston network simulation data used in this study are derived from third-party simulation resources and are subject to their data-sharing restrictions. The experimental settings, processed results, and code generated in this study will be made available in this repository upon publication.
+The package is intended to make the paper's test networks, network-partitioning workflow, signal-control experiment setup, and reported SUMO results available in a compact, reviewable form.

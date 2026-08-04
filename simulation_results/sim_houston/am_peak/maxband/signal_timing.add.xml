@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional><tlLogic id="152761107" type="actuated" programID="major_corridor_maxband_actuated" offset="0">
+        <phase duration="19" state="GGGGGrrrrrr" minDur="8.6" maxDur="31.3" />
+        <phase duration="4.0" state="yyyyyrrrrrr" minDur="4.0" maxDur="4.0" />
+        <phase duration="18" state="rrrrrGGGGGG" minDur="8.1" maxDur="29.7" />
+        <phase duration="4.0" state="rrrrryyyyyy" minDur="4.0" maxDur="4.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152781950" type="actuated" programID="major_corridor_maxband_actuated" offset="9">
+        <phase duration="19" state="GGGGGrrrr" minDur="8.6" maxDur="31.3" />
+        <phase duration="4.0" state="yyyyyrrrr" minDur="4.0" maxDur="4.0" />
+        <phase duration="18" state="rrrrrGGGG" minDur="8.1" maxDur="29.7" />
+        <phase duration="4.0" state="rrrrryyyy" minDur="4.0" maxDur="4.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="153281132" type="actuated" programID="major_corridor_maxband_actuated" offset="18">
+        <phase duration="19" state="GGGGrrrrr" minDur="8.6" maxDur="31.3" />
+        <phase duration="4.0" state="yyyyrrrrr" minDur="4.0" maxDur="4.0" />
+        <phase duration="18" state="rrrrGGGGG" minDur="8.1" maxDur="29.7" />
+        <phase duration="4.0" state="rrrryyyyy" minDur="4.0" maxDur="4.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="153336885" type="actuated" programID="major_corridor_maxband_actuated" offset="27">
+        <phase duration="19" state="GGGGGrrrr" minDur="8.6" maxDur="31.3" />
+        <phase duration="4.0" state="yyyyyrrrr" minDur="4.0" maxDur="4.0" />
+        <phase duration="18" state="rrrrrGGGG" minDur="8.1" maxDur="29.7" />
+        <phase duration="4.0" state="rrrrryyyy" minDur="4.0" maxDur="4.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152478649" type="actuated" programID="major_corridor_maxband_actuated" offset="35">
+        <phase duration="19" state="GGGGrrrrr" minDur="8.6" maxDur="31.3" />
+        <phase duration="4.0" state="yyyyrrrrr" minDur="4.0" maxDur="4.0" />
+        <phase duration="18" state="rrrrGGGGG" minDur="8.1" maxDur="29.7" />
+        <phase duration="4.0" state="rrrryyyyy" minDur="4.0" maxDur="4.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152113845" type="actuated" programID="major_corridor_maxband_actuated" offset="45">
+        <phase duration="21" state="GGGGGrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="20" state="rrrrrGGGGG" minDur="9.0" maxDur="33.0" />
+        <phase duration="2.0" state="rrrrryyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152189431" type="actuated" programID="major_corridor_maxband_actuated" offset="8">
+        <phase duration="21" state="GGGGGGGrrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyyyrrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="20" state="rrrrrrrGGGGGGG" minDur="9.0" maxDur="33.0" />
+        <phase duration="2.0" state="rrrrrrryyyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152736090" type="actuated" programID="major_corridor_maxband_actuated" offset="17">
+        <phase duration="21" state="GGGGGGGrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyyyrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="20" state="rrrrrrrGGGGGG" minDur="9.0" maxDur="33.0" />
+        <phase duration="2.0" state="rrrrrrryyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    </additional>

@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional><tlLogic id="1863241632" type="actuated" programID="original_minmax_actuated" offset="0">
+        <phase duration="35" state="rrGGGGg" minDur="7" maxDur="50" />
+        <phase duration="5" state="rryyyyg" />
+        <phase duration="6" state="rrrrGGG" minDur="7" maxDur="50" />
+        <phase duration="5" state="rrrryyy" />
+        <phase duration="34" state="GGGrrrr" minDur="10" maxDur="50" />
+        <phase duration="5" state="yyyrrrr" />
+    </tlLogic>
+    <tlLogic id="2330725114" type="actuated" programID="original_minmax_actuated" offset="0">
+        <phase duration="35" state="rrGGGg" minDur="7" maxDur="50" />
+        <phase duration="5" state="rryyyg" />
+        <phase duration="6" state="rrrrGG" minDur="7" maxDur="50" />
+        <phase duration="5" state="rrrryy" />
+        <phase duration="34" state="GGGrrr" minDur="10" maxDur="50" />
+        <phase duration="5" state="yyyrrr" />
+    </tlLogic>
+    <tlLogic id="243749571" type="actuated" programID="original_minmax_actuated" offset="0">
+        <phase duration="29" state="GGgrrrGGrrrr" minDur="10" maxDur="50" />
+        <phase duration="5" state="yygrrryyrrrr" />
+        <phase duration="6" state="rrGrrrrrGrrr" minDur="10" maxDur="50" />
+        <phase duration="5" state="rryrrrrryrrr" />
+        <phase duration="29" state="rrrGGgrrrGGg" minDur="5" maxDur="50" />
+        <phase duration="5" state="rrryygrrryyg" />
+        <phase duration="6" state="rrrrrGrrrrrG" minDur="5" maxDur="50" />
+        <phase duration="5" state="rrrrryrrrrry" />
+    </tlLogic>
+    <tlLogic id="89173763" type="actuated" programID="original_minmax_actuated" offset="0">
+        <phase duration="29" state="rrrGGgrrrGGg" minDur="5" maxDur="50" />
+        <phase duration="5" state="rrryygrrryyg" />
+        <phase duration="6" state="rrrrrGrrrrrG" minDur="5" maxDur="50" />
+        <phase duration="5" state="rrrrryrrrrry" />
+        <phase duration="29" state="GGrrrrGGgrrr" minDur="10" maxDur="50" />
+        <phase duration="5" state="yyrrrryygrrr" />
+        <phase duration="6" state="rrGrrrrrGrrr" minDur="10" maxDur="50" />
+        <phase duration="5" state="rryrrrrryrrr" />
+    </tlLogic>
+    <tlLogic id="gneJ143" type="actuated" programID="original_minmax_actuated" offset="0">
+        <phase duration="38" state="rrrGGGGgGGGg" minDur="5" maxDur="50" />
+        <phase duration="3" state="rrryyyygyyyg" />
+        <phase duration="6" state="rrrrrrrGrrrG" minDur="5" maxDur="50" />
+        <phase duration="3" state="rrrrrrryrrry" />
+        <phase duration="37" state="GGGGrrrrrrrr" minDur="5" maxDur="50" />
+        <phase duration="3" state="yyyyrrrrrrrr" />
+    </tlLogic>
+    <tlLogic id="gneJ208" type="actuated" programID="original_minmax_actuated" offset="0">
+        <phase duration="35" state="GrrrGG" minDur="10" maxDur="50" />
+        <phase duration="5" state="yrrryy" />
+        <phase duration="6" state="GGrrrr" minDur="10" maxDur="50" />
+        <phase duration="5" state="yyrrrr" />
+        <phase duration="34" state="rrGGGr" minDur="10" maxDur="50" />
+        <phase duration="5" state="rryyyr" />
+    </tlLogic>
+    <tlLogic id="gneJ210" type="actuated" programID="original_minmax_actuated" offset="0">
+        <phase duration="38" state="GGggrrrrrrGGGG" minDur="5" maxDur="50" />
+        <phase duration="3" state="yyggrrrrrryyyy" />
+        <phase duration="6" state="GGGGrrrrrrrrrr" minDur="5" maxDur="50" />
+        <phase duration="3" state="yyyyrrrrrrrrrr" />
+        <phase duration="37" state="rrrrGGGGGGGGrr" minDur="5" maxDur="50" />
+        <phase duration="3" state="rrrryyyyyyyyrr" />
+    </tlLogic>
+    <tlLogic id="gneJ255" type="actuated" programID="original_minmax_actuated" offset="0">
+        <phase duration="38" state="GGGGGgrrr" minDur="5" maxDur="50" />
+        <phase duration="3" state="yyyyygrrr" />
+        <phase duration="6" state="rrrGGGrrr" minDur="5" maxDur="50" />
+        <phase duration="3" state="rrryyyrrr" />
+        <phase duration="37" state="GrrrrrGGG" minDur="5" maxDur="50" />
+        <phase duration="3" state="yrrrrryyy" />
+    </tlLogic>
+    <tlLogic id="gneJ257" type="actuated" programID="original_minmax_actuated" offset="0">
+        <phase duration="38" state="GGrrrrGg" minDur="5" maxDur="50" />
+        <phase duration="3" state="yyrrrryg" />
+        <phase duration="6" state="rrrrrrGG" minDur="5" maxDur="50" />
+        <phase duration="3" state="rrrrrryy" />
+        <phase duration="37" state="rrGGGGrr" minDur="5" maxDur="50" />
+        <phase duration="3" state="rryyyyrr" />
+    </tlLogic>
+
+    </additional>

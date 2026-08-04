@@ -1,0 +1,9 @@
+Network,Period,Original fixed time plan,Original actuated plan,Optimized fixed time plan,Optimized actuated plan,Maxband,Multiband,Network Progression,Proposed
+Germany,AM,144.921,113.383,121.139,98.745,120.027,105.869,89.613,74.695
+Germany,Midday,108.676,90.142,86.284,82.25,85.822,78.536,59.657,58.806
+Germany,PM,150.464,109.09,116.349,93.216,134.706,101.991,84.125,75.765
+Germany,Off-peak,88.225,75.559,68.256,63.837,71.197,63.216,48.053,46.583
+Houston,AM,87.725,33.111,70.795,26.904,77.276,49.403,25.538,22.305
+Houston,Midday,87.608,40.522,62.454,27.944,77.851,49.737,22.286,21.432
+Houston,PM,88.036,31.706,67.499,28.17,78.533,78.987,23.916,22.66
+Houston,Off-peak,86.656,35.383,76.433,31.602,78.127,72.733,20.542,20.542

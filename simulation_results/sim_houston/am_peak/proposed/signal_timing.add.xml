@@ -1,0 +1,195 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional><tlLogic id="152263384" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="20">
+        <phase duration="19" state="GGGGGrrrrr" minDur="8.6" maxDur="31.3" />
+        <phase duration="4.0" state="yyyyyrrrrr" minDur="4.0" maxDur="4.0" />
+        <phase duration="15" state="rrrrrGGGGG" minDur="6.8" maxDur="24.8" />
+        <phase duration="4.0" state="rrrrryyyyy" minDur="4.0" maxDur="4.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152761100" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="23">
+        <phase duration="20" state="GGGGGGrrrrrr" minDur="9.0" maxDur="33.0" />
+        <phase duration="2.0" state="yyyyyyrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="2.0" state="rrrrrrrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="16" state="rrrrrrGGGGGG" minDur="7.2" maxDur="26.4" />
+        <phase duration="2.0" state="rrrrrryyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152761107" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="24">
+        <phase duration="19" state="GGGGGrrrrrr" minDur="8.6" maxDur="31.3" />
+        <phase duration="4.0" state="yyyyyrrrrrr" minDur="4.0" maxDur="4.0" />
+        <phase duration="15" state="rrrrrGGGGGG" minDur="6.8" maxDur="24.8" />
+        <phase duration="4.0" state="rrrrryyyyyy" minDur="4.0" maxDur="4.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152700493" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="25">
+        <phase duration="21" state="GGGGrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrryyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152781942" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="28">
+        <phase duration="21" state="GGGGGrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrryyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152781947" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="29">
+        <phase duration="21" state="GGGGGGrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyyrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrrGGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrrryyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152781950" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="30">
+        <phase duration="19" state="GGGGGrrrr" minDur="8.6" maxDur="31.3" />
+        <phase duration="4.0" state="yyyyyrrrr" minDur="4.0" maxDur="4.0" />
+        <phase duration="15" state="rrrrrGGGG" minDur="6.8" maxDur="24.8" />
+        <phase duration="4.0" state="rrrrryyyy" minDur="4.0" maxDur="4.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152700490" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="31">
+        <phase duration="21" state="GGGGrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrryyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152791985" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="34">
+        <phase duration="21" state="GGGGGGrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyyrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrrGGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrrryyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="153093645" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="35">
+        <phase duration="21" state="GGGGGrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrGGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrryyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="153281132" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="36">
+        <phase duration="19" state="GGGGrrrrr" minDur="8.6" maxDur="31.3" />
+        <phase duration="4.0" state="yyyyrrrrr" minDur="4.0" maxDur="4.0" />
+        <phase duration="15" state="rrrrGGGGG" minDur="6.8" maxDur="24.8" />
+        <phase duration="4.0" state="rrrryyyyy" minDur="4.0" maxDur="4.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152700489" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="37">
+        <phase duration="21" state="GGGGGrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrGGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrryyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152791979" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="40">
+        <phase duration="21" state="GGGGGGGrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyyyrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrrrGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrrrryyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="153093644" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="41">
+        <phase duration="21" state="GGGGGrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrryyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="153336885" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="0">
+        <phase duration="19" state="GGGGGrrrr" minDur="8.6" maxDur="31.3" />
+        <phase duration="4.0" state="yyyyyrrrr" minDur="4.0" maxDur="4.0" />
+        <phase duration="15" state="rrrrrGGGG" minDur="6.8" maxDur="24.8" />
+        <phase duration="4.0" state="rrrrryyyy" minDur="4.0" maxDur="4.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152700482" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="1">
+        <phase duration="21" state="GGGGGrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrryyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152478641" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="4">
+        <phase duration="21" state="GGGGGGrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyyrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrrGGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrrryyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152478644" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="5">
+        <phase duration="21" state="GGGGGGGrrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyyyrrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrrrGGGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrrrryyyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152478649" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="6">
+        <phase duration="19" state="GGGGrrrrr" minDur="8.6" maxDur="31.3" />
+        <phase duration="4.0" state="yyyyrrrrr" minDur="4.0" maxDur="4.0" />
+        <phase duration="15" state="rrrrGGGGG" minDur="6.8" maxDur="24.8" />
+        <phase duration="4.0" state="rrrryyyyy" minDur="4.0" maxDur="4.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152478651" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="7">
+        <phase duration="21" state="GGGGrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrryyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152113840" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="10">
+        <phase duration="21" state="GGGGGGGrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyyyrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrrrGGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrrrryyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152113843" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="11">
+        <phase duration="21" state="GGGGGGGrrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyyyrrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrrrGGGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrrrryyyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152113845" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="12">
+        <phase duration="21" state="GGGGGrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrryyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152113849" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="13">
+        <phase duration="21" state="GGGGGrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrGGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrryyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152189427" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="16">
+        <phase duration="21" state="GGGGGGGrrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyyyrrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrrrGGGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrrrryyyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152189429" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="17">
+        <phase duration="21" state="GGGGGrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrGGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrryyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152189431" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="18">
+        <phase duration="21" state="GGGGGGGrrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyyyrrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrrrGGGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrrrryyyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152189434" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="19">
+        <phase duration="21" state="GGGGGrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrryyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152736084" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="22">
+        <phase duration="21" state="GGGGGGrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyyrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrrGGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrrryyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152736088" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="23">
+        <phase duration="21" state="GGGGGGrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyyrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrrGGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrrryyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152736090" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="24">
+        <phase duration="21" state="GGGGGGGrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyyyrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrrrGGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrrrryyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152700480" type="actuated" programID="proposed_partition_actuated_selected_plan_overlay" offset="25">
+        <phase duration="21" state="GGGGGGrrrrrr" minDur="9.5" maxDur="34.6" />
+        <phase duration="2.0" state="yyyyyyrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="17" state="rrrrrrGGGGGG" minDur="7.7" maxDur="28.0" />
+        <phase duration="2.0" state="rrrrrryyyyyy" minDur="2.0" maxDur="2.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    </additional>

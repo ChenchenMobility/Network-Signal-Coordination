@@ -1,0 +1,195 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional><tlLogic id="152113840" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGGGrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyyyrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrrrGGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrrrryyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152113843" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGGGrrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyyyrrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrrrGGGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrrrryyyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152113845" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrryyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152113849" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrGGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrryyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152189427" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGGGrrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyyyrrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrrrGGGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrrrryyyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152189429" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrGGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrryyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152189431" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGGGrrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyyyrrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrrrGGGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrrrryyyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152189434" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrryyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152263384" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="39" state="GGGGGrrrrr" minDur="17.6" maxDur="64.3" />
+        <phase duration="6.0" state="yyyyyrrrrr" minDur="6.0" maxDur="6.0" />
+        <phase duration="39" state="rrrrrGGGGG" minDur="17.6" maxDur="64.3" />
+        <phase duration="6.0" state="rrrrryyyyy" minDur="6.0" maxDur="6.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152478641" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGGrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyyrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrrGGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrrryyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152478644" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGGGrrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyyyrrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrrrGGGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrrrryyyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152478649" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="39" state="GGGGrrrrr" minDur="17.6" maxDur="64.3" />
+        <phase duration="6.0" state="yyyyrrrrr" minDur="6.0" maxDur="6.0" />
+        <phase duration="39" state="rrrrGGGGG" minDur="17.6" maxDur="64.3" />
+        <phase duration="6.0" state="rrrryyyyy" minDur="6.0" maxDur="6.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152478651" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrryyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152700480" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGGrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyyrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrrGGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrrryyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152700482" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrryyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152700489" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrGGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrryyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152700490" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrryyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152700493" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrryyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152736084" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGGrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyyrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrrGGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrrryyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152736088" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGGrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyyrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrrGGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrrryyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152736090" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGGGrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyyyrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrrrGGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrrrryyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152761100" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGGrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyyrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="2.0" state="rrrrrrrrrrrr" minDur="2.0" maxDur="2.0" />
+        <phase duration="41" state="rrrrrrGGGGGG" minDur="18.4" maxDur="67.6" />
+        <phase duration="3.0" state="rrrrrryyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152761107" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="39" state="GGGGGrrrrrr" minDur="17.6" maxDur="64.3" />
+        <phase duration="6.0" state="yyyyyrrrrrr" minDur="6.0" maxDur="6.0" />
+        <phase duration="39" state="rrrrrGGGGGG" minDur="17.6" maxDur="64.3" />
+        <phase duration="6.0" state="rrrrryyyyyy" minDur="6.0" maxDur="6.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152781942" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrryyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152781947" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGGrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyyrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrrGGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrrryyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152781950" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="39" state="GGGGGrrrr" minDur="17.6" maxDur="64.3" />
+        <phase duration="6.0" state="yyyyyrrrr" minDur="6.0" maxDur="6.0" />
+        <phase duration="39" state="rrrrrGGGG" minDur="17.6" maxDur="64.3" />
+        <phase duration="6.0" state="rrrrryyyy" minDur="6.0" maxDur="6.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152791979" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGGGrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyyyrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrrrGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrrrryyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="152791985" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGGrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyyrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrrGGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrrryyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="153093644" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrryyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="153093645" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="42" state="GGGGGrrrrrr" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="yyyyyrrrrrr" minDur="3.0" maxDur="3.0" />
+        <phase duration="42" state="rrrrrGGGGGG" minDur="18.9" maxDur="69.3" />
+        <phase duration="3.0" state="rrrrryyyyyy" minDur="3.0" maxDur="3.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="153281132" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="39" state="GGGGrrrrr" minDur="17.6" maxDur="64.3" />
+        <phase duration="6.0" state="yyyyrrrrr" minDur="6.0" maxDur="6.0" />
+        <phase duration="39" state="rrrrGGGGG" minDur="17.6" maxDur="64.3" />
+        <phase duration="6.0" state="rrrryyyyy" minDur="6.0" maxDur="6.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    <tlLogic id="153336885" type="actuated" programID="sumo_actuated" offset="0">
+        <phase duration="39" state="GGGGGrrrr" minDur="17.6" maxDur="64.3" />
+        <phase duration="6.0" state="yyyyyrrrr" minDur="6.0" maxDur="6.0" />
+        <phase duration="39" state="rrrrrGGGG" minDur="17.6" maxDur="64.3" />
+        <phase duration="6.0" state="rrrrryyyy" minDur="6.0" maxDur="6.0" />
+    <param key="max-gap" value="3.0" /><param key="detector-gap" value="1.0" /><param key="passing-time" value="2.0" /><param key="show-detectors" value="false" /><param key="file" value="NUL" /><param key="freq" value="300" /><param key="jam-threshold" value="-1" /><param key="detector-length" value="0" /><param key="build-all-detectors" value="false" /></tlLogic>
+    </additional>
